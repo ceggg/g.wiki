@@ -4,4 +4,4 @@ https://github.com/ceggg/g/wiki/g
 # 手动访问9cf.top
 # 访问不了加www
 # 官方信箱9cftop@gmail.com
-任意发送邮件，可获得最新地址。
+注：如果上方域名访问不了，请任意发送至邮件，可获得最新地址。
