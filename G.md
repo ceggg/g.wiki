@@ -9,7 +9,7 @@
 ### （比如）2.5cf.ltd
 ### （比如）3.5cf.ltd
 ### （比如）4.5cf.ltd
-# 官方信箱9cftop@gmail.com
+# 官方信箱shaoweiggg@gmail.com
 注：如果上方域名访问不了，请任意发送邮件至信箱，即可获得最新地址。
 
 
